@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "possibilia"
+version = "0.0.1"
+description = "Cross-Impact Balance (CIB) scenario and futures analysis."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Kasra Motlaghzadeh" }]
+keywords = ["scenarios", "futures", "foresight", "cross-impact-balance", "cib", "polycrisis"]
+classifiers = [
+  "Development Status :: 1 - Planning",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering",
+]
+
+[project.urls]
+Homepage = "https://github.com/kmzadeh/possibilia"
+Repository = "https://github.com/kmzadeh/possibilia"
+Issues = "https://github.com/kmzadeh/possibilia/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/possibilia"]
